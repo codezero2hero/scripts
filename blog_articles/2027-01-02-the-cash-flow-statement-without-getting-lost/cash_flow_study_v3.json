@@ -1,0 +1,283 @@
+{
+  "min_revenue": 50000000,
+  "years": {
+    "2013": {
+      "companies": 2345,
+      "profit": 1710,
+      "profit_cash_out": 70,
+      "profit_cash_above": 1402,
+      "loss": 635,
+      "loss_cash_in": 437
+    },
+    "2014": {
+      "companies": 2440,
+      "profit": 1769,
+      "profit_cash_out": 74,
+      "profit_cash_above": 1486,
+      "loss": 671,
+      "loss_cash_in": 429
+    },
+    "2015": {
+      "companies": 2438,
+      "profit": 1614,
+      "profit_cash_out": 53,
+      "profit_cash_above": 1362,
+      "loss": 824,
+      "loss_cash_in": 572
+    },
+    "2016": {
+      "companies": 2680,
+      "profit": 1783,
+      "profit_cash_out": 69,
+      "profit_cash_above": 1543,
+      "loss": 897,
+      "loss_cash_in": 618
+    },
+    "2017": {
+      "companies": 2712,
+      "profit": 1853,
+      "profit_cash_out": 94,
+      "profit_cash_above": 1486,
+      "loss": 859,
+      "loss_cash_in": 550
+    },
+    "2018": {
+      "companies": 2765,
+      "profit": 1866,
+      "profit_cash_out": 70,
+      "profit_cash_above": 1537,
+      "loss": 899,
+      "loss_cash_in": 544
+    },
+    "2019": {
+      "companies": 2852,
+      "profit": 1738,
+      "profit_cash_out": 85,
+      "profit_cash_above": 1464,
+      "loss": 1114,
+      "loss_cash_in": 673
+    },
+    "2020": {
+      "companies": 2835,
+      "profit": 1505,
+      "profit_cash_out": 54,
+      "profit_cash_above": 1295,
+      "loss": 1330,
+      "loss_cash_in": 836
+    },
+    "2021": {
+      "companies": 2888,
+      "profit": 1880,
+      "profit_cash_out": 162,
+      "profit_cash_above": 1327,
+      "loss": 1008,
+      "loss_cash_in": 457
+    },
+    "2022": {
+      "companies": 2895,
+      "profit": 1797,
+      "profit_cash_out": 158,
+      "profit_cash_above": 1217,
+      "loss": 1098,
+      "loss_cash_in": 464
+    },
+    "2023": {
+      "companies": 2805,
+      "profit": 1763,
+      "profit_cash_out": 87,
+      "profit_cash_above": 1441,
+      "loss": 1042,
+      "loss_cash_in": 559
+    },
+    "2024": {
+      "companies": 2678,
+      "profit": 1705,
+      "profit_cash_out": 59,
+      "profit_cash_above": 1451,
+      "loss": 973,
+      "loss_cash_in": 557
+    },
+    "2025": {
+      "companies": 2548,
+      "profit": 1650,
+      "profit_cash_out": 64,
+      "profit_cash_above": 1385,
+      "loss": 898,
+      "loss_cash_in": 527
+    }
+  },
+  "next_year": {
+    "2013": {
+      "burned": [
+        70,
+        18
+      ],
+      "collected": [
+        1628,
+        175
+      ]
+    },
+    "2014": {
+      "burned": [
+        65,
+        22
+      ],
+      "collected": [
+        1602,
+        271
+      ]
+    },
+    "2015": {
+      "burned": [
+        48,
+        16
+      ],
+      "collected": [
+        1457,
+        175
+      ]
+    },
+    "2016": {
+      "burned": [
+        62,
+        13
+      ],
+      "collected": [
+        1629,
+        200
+      ]
+    },
+    "2017": {
+      "burned": [
+        92,
+        27
+      ],
+      "collected": [
+        1683,
+        202
+      ]
+    },
+    "2018": {
+      "burned": [
+        65,
+        27
+      ],
+      "collected": [
+        1694,
+        265
+      ]
+    },
+    "2019": {
+      "burned": [
+        80,
+        36
+      ],
+      "collected": [
+        1590,
+        400
+      ]
+    },
+    "2020": {
+      "burned": [
+        51,
+        17
+      ],
+      "collected": [
+        1387,
+        139
+      ]
+    },
+    "2021": {
+      "burned": [
+        152,
+        66
+      ],
+      "collected": [
+        1644,
+        216
+      ]
+    },
+    "2022": {
+      "burned": [
+        149,
+        50
+      ],
+      "collected": [
+        1569,
+        188
+      ]
+    },
+    "2023": {
+      "burned": [
+        80,
+        31
+      ],
+      "collected": [
+        1624,
+        190
+      ]
+    },
+    "2024": {
+      "burned": [
+        55,
+        26
+      ],
+      "collected": [
+        1570,
+        187
+      ]
+    }
+  },
+  "pooled": {
+    "burned": [
+      969,
+      349
+    ],
+    "collected": [
+      19077,
+      2608
+    ]
+  },
+  "by_margin": {
+    "under 2%": {
+      "burned": [
+        267,
+        116
+      ],
+      "collected": [
+        2342,
+        658
+      ]
+    },
+    "2% to 5%": {
+      "burned": [
+        266,
+        81
+      ],
+      "collected": [
+        4084,
+        706
+      ]
+    },
+    "5% to 10%": {
+      "burned": [
+        215,
+        59
+      ],
+      "collected": [
+        5412,
+        577
+      ]
+    },
+    "over 10%": {
+      "burned": [
+        221,
+        93
+      ],
+      "collected": [
+        7239,
+        667
+      ]
+    }
+  }
+}
